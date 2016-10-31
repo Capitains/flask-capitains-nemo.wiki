@@ -8,5 +8,5 @@
 **A3:** <br>
 
 **Q4:** Would `r_passage` be used in document-level queries, e.g. when requesting the [TOC for Smith](http://cts.perseids.org/read/pdlrefwk/viaf88890045/003/perseus-eng1/)?<br>
-**A4:**<br>
+**A4:** Apparently not, the route for that should be `r_version`<br>
 
